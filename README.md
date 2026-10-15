@@ -1,4 +1,4 @@
-# Hi, I'm OnChainGio 👋
+# Hi, I'm Giovanni 👋
 
 ### DeFi Researcher & On-chain Analyst
 
