@@ -13,11 +13,11 @@ I focus on dissecting DeFi protocols, analyzing on-chain data, and understanding
 
 ### ✍️ Writing
 I publish my full research reports here: 
-👉 [paragraph.xyz/@onchaingio](https://paragraph.com/@giovanni-lbj)
+👉 [paragraph.xyz/@giovanni_lbj](https://paragraph.com/@giovanni-lbj)
 
 ### 🌐 Connect with me
 - **X (Twitter):** [@OnChainGio](https://x.com/OnChainGio)
-- **Link3:** [link3.to/onchaingio](https://link3.to/onchaingio)
+- **Telegram:** [@giovanni_lbj]
 
 ---
 *"In code we trust, but on-chain we verify."*
