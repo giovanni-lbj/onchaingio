@@ -17,7 +17,7 @@ I publish my full research reports here:
 
 ### 🌐 Connect with me
 - **X (Twitter):** [@OnChainGio](https://x.com/OnChainGio)
-- **Telegram:** [@giovanni_lbj]
+- **Telegram:** @giovanni_lbj
 
 ---
 *"In code we trust, but on-chain we verify."*
